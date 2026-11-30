@@ -1,12 +1,20 @@
 # Project Progress
 
-## Current state — 2026-11-19
+## Current state — 2026-11-30
 
 - Working branch verified as `feature/agent-memory-bank`.
 - `BRIEFING.md` was copied to the repository root from `CONTEXT-healthcore-briefing.md`; byte-for-byte equality was verified. The source briefing and `CONTEXT.md` remain unchanged.
 - Created `memory-bank/projectbrief.md`, `memory-bank/techContext.md`, `memory-bank/progress.md`, and root `AGENTS.md` for HealthCore-specific project context and development-agent governance.
 - This milestone is limited to repository context and governance. No product applications or product code have been created.
 - No commit or push has been made.
+- Added the always-active `.agents/rules/healthcore-governance.md` rule for
+  HealthCore scope, privacy, repository routing, and validation.
+- Added the reusable `.agents/skills/healthcore-context-validation/SKILL.md`
+  skill with a single objective, documented inputs, procedure, and verifiable
+  acceptance criteria.
+- Validation completed: the branch is `feature/agent-memory-bank`; the new
+  files are under `.agents/` and the progress record under `memory-bank/`;
+  no product folders were changed.
 
 ## Planned milestone steps
 
