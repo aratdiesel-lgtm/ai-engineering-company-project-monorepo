@@ -1,28 +1,27 @@
-# Project Progress
+# Progreso del proyecto
 
-## Current state — 2026-11-30
+## Estado actual — 2026-11-30
 
-- Working branch verified as `feature/agent-memory-bank`.
-- `BRIEFING.md` was copied to the repository root from `CONTEXT-healthcore-briefing.md`; byte-for-byte equality was verified. The source briefing and `CONTEXT.md` remain unchanged.
-- Created `memory-bank/projectbrief.md`, `memory-bank/techContext.md`, `memory-bank/progress.md`, and root `AGENTS.md` for HealthCore-specific project context and development-agent governance.
-- This milestone is limited to repository context and governance. No product applications or product code have been created.
-- No commit or push has been made.
-- Added the always-active `.agents/rules/healthcore-governance.md` rule for
-  HealthCore scope, privacy, repository routing, and validation.
-- Added the reusable `.agents/skills/healthcore-context-validation/SKILL.md`
-  skill with a single objective, documented inputs, procedure, and verifiable
-  acceptance criteria.
-- Validation completed: the branch is `feature/agent-memory-bank`; the new
-  files are under `.agents/` and the progress record under `memory-bank/`;
-  no product folders were changed.
+- Se verificó que la rama de trabajo es `feature/agent-memory-bank`.
+- `BRIEFING.md` se copió a la raíz del repositorio desde `CONTEXT-healthcore-briefing.md`; se verificó la igualdad byte por byte. El briefing fuente y `CONTEXT.md` permanecen sin cambios.
+- Se crearon `memory-bank/projectbrief.md`, `memory-bank/techContext.md`, `memory-bank/progress.md` y el `AGENTS.md` raíz para aportar contexto específico de HealthCore y gobernanza de los agentes de desarrollo.
+- Este hito está limitado a contexto y gobernanza del repositorio. No se han creado aplicaciones ni código de producto.
+- No se ha realizado ningún commit ni push.
+- Se añadió la regla siempre activa `.agents/rules/healthcore-governance.md` para
+  el alcance de HealthCore, la privacidad, el enrutamiento del repositorio y la validación.
+- Se añadió la skill reutilizable `.agents/skills/healthcore-context-validation/SKILL.md`
+  con un objetivo único, entradas documentadas, procedimiento y criterios de aceptación verificables.
+- Validación completada: la rama es `feature/agent-memory-bank`; los nuevos
+  archivos están bajo `.agents/` y el registro de progreso bajo `memory-bank/`;
+  no se modificaron carpetas de producto.
 
-## Planned milestone steps
+## Pasos planificados del hito
 
-1. Define focused development-agent rules under `.agents/rules/` for the approved repository workflow and HealthCore constraints.
-2. Add a reusable development skill under `.agents/skills/` for maintaining or validating the HealthCore project context, if required by the milestone.
-3. Validate the rules and skill against `AGENTS.md`, `BRIEFING.md`, and the repository/folder READMEs; review status and diff for scope, formatting, and untracked files.
-4. Prepare a proposed pull request targeting `main` for developer review. Do not create a commit or push as part of this progress entry; the developer handles approval and any manual commit.
+1. Definir reglas enfocadas para agentes de desarrollo bajo `.agents/rules/` para el flujo aprobado del repositorio y las restricciones de HealthCore.
+2. Añadir una skill reutilizable de desarrollo bajo `.agents/skills/` para mantener o validar el contexto del proyecto HealthCore, si el hito lo requiere.
+3. Validar las reglas y la skill contra `AGENTS.md`, `BRIEFING.md` y los README del repositorio y las carpetas; revisar el estado y el diff para comprobar alcance, formato y archivos no rastreados.
+4. Preparar un pull request propuesto dirigido a `main` para revisión del desarrollador. No crear un commit ni ejecutar push como parte de esta entrada de progreso; el desarrollador gestiona la aprobación y cualquier commit manual.
 
-## Update discipline
+## Disciplina de actualización
 
-Update this file when milestone scope or verified implementation status changes. Keep planned work distinct from completed work, record validation outcomes, and never describe a PR, commit, or product implementation as complete unless it has actually happened.
+Actualiza este archivo cuando cambie el alcance del hito o el estado verificado de implementación. Mantén separados el trabajo planificado y el completado, registra los resultados de validación y nunca describes un PR, commit o implementación de producto como completados salvo que hayan ocurrido realmente.

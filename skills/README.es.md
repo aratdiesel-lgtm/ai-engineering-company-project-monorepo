@@ -4,3 +4,7 @@ Esta carpeta contiene las **skills de agentes** (capacidades reusables) que ayud
 
 - **Propósito principal**: estandarizar cómo los agentes de IA asisten al equipo en los distintos hitos del proyecto transversal.
 - **Recomendación**: documenta cada skill que añadas (cuándo usarla, inputs/outputs esperados, ejemplos) y mantén una estructura clara por subcarpetas para facilitar su descubrimiento.
+
+## Recursos disponibles
+
+- [Métricas comunes para análisis de datos](./data-analysis/resources/common_metrics.es.md)

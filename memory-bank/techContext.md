@@ -1,43 +1,43 @@
-# Technical Context
+# Contexto técnico
 
-## Monorepo structure and ownership
+## Estructura y propiedad del monorepo
 
-Use the existing top-level folders and their `README.md` files as the routing authority. Do not invent parallel top-level trees or place all work in the repository root.
+Usa las carpetas existentes de primer nivel y sus archivos `README.md` como autoridad de ubicación. No inventes árboles paralelos de primer nivel ni pongas todo el trabajo en la raíz del repositorio.
 
-- `./uis/website`: public-facing website, served at `/` in its own deployment or development environment.
-- `./uis/backoffice`: internal application, served at `/` in its own deployment or development environment.
-- `/services`: the company's centralized FastAPI API. Keep domain endpoints in the central application; extract a worker only when a genuinely separate runtime is needed. Do not introduce premature microservices.
-- `data/`: raw inputs, pipelines, processed artifacts, and evaluation sets. Keep raw and processed data distinct, document provenance/schema/refresh and quality, and do not commit sensitive patient data; prefer synthetic or anonymized evaluation data.
-- `agents/`: product agents, one concrete agent per subfolder with its own documentation, prompts/tools wiring, and tests.
-- `skills/`: reusable product-agent capabilities, organized as discoverable skill folders and documented with their use, inputs/outputs, and examples.
-- `mcps/`: MCP servers, one server per subfolder with documentation of exposed tools and resources.
-- `workflows/`: operational automation; document triggers, inputs/outputs, credentials, steps, and error handling.
-- `packages/`: versionable shared code packages, each with a README and documented public API/consumption.
-- `shared/`: smaller unbundled schemas, templates, assets, and shared configuration; document consumers.
-- `docs/`: cross-cutting architecture, decisions, security, observability, and conventions.
-- `infra/`: infrastructure and deployment configuration.
-- `scripts/`: small repeatable helper scripts with usage and requirements documented.
-- `internal/`: structured engineering tools with their own dependencies, tests, and installation guidance.
+- `./uis/website`: sitio web público, servido en `/` en su propio entorno de despliegue o desarrollo.
+- `./uis/backoffice`: aplicación interna, servida en `/` en su propio entorno de despliegue o desarrollo.
+- `/services`: API FastAPI centralizada de la empresa. Mantén los endpoints de dominio en la aplicación central; extrae un worker solo cuando exista una necesidad real de un runtime independiente. No introduzcas microservicios prematuros.
+- `data/`: entradas en bruto, pipelines, artefactos procesados y conjuntos de evaluación. Mantén separados los datos brutos y procesados, documenta procedencia, esquema, actualización y calidad, y no añadas al repositorio datos sensibles de pacientes; prefiere datos sintéticos o anonimizados para evaluación.
+- `agents/`: agentes de producto, un agente concreto por subcarpeta con su documentación, configuración de prompts/herramientas y pruebas.
+- `skills/`: capacidades reutilizables de agentes de producto, organizadas como carpetas de skills localizables y documentadas con uso, entradas/salidas y ejemplos.
+- `mcps/`: servidores MCP, un servidor por subcarpeta con documentación de las herramientas y recursos expuestos.
+- `workflows/`: automatización operativa; documenta disparadores, entradas/salidas, credenciales, pasos y manejo de errores.
+- `packages/`: paquetes de código compartido versionables, cada uno con README y API pública/consumo documentados.
+- `shared/`: esquemas, plantillas, recursos y configuración compartida más pequeños y sin empaquetar; documenta los consumidores.
+- `docs/`: arquitectura transversal, decisiones, seguridad, observabilidad y convenciones.
+- `infra/`: infraestructura y configuración de despliegue.
+- `scripts/`: scripts auxiliares pequeños y repetibles, con uso y requisitos documentados.
+- `internal/`: herramientas de ingeniería estructuradas con sus propias dependencias, pruebas y guía de instalación.
 
-The root README describes this repository as a starter structure rather than a runnable product stack; it reports no root workspace runner. Verify actual folder guidance before adding files. In particular, the root README specifies a centralized FastAPI backend and advises against splitting into many microservices early.
+El README raíz describe este repositorio como una estructura inicial, no como un stack de producto ejecutable; no informa de ningún runner de workspace en la raíz. Verifica la guía real de cada carpeta antes de añadir archivos. En particular, el README raíz especifica un backend FastAPI centralizado y recomienda evitar dividirlo prematuramente en muchos microservicios.
 
-## Development-agent configuration vs. product assets
+## Configuración de agentes de desarrollo frente a activos de producto
 
-These locations have different purposes and must not be conflated:
+Estas ubicaciones tienen propósitos distintos y no deben confundirse:
 
-- `.agents/`, root `AGENTS.md`, and `memory-bank/` are development-agent configuration, instructions, and project context. They guide work performed on the repository; they are not HealthCore runtime features.
-- `/agents`, `/skills`, `/uis`, and `/services` hold product deliverables (agents, reusable product capabilities, user interfaces, and backend/API code) and must follow their own folder READMEs.
+- `.agents/`, el `AGENTS.md` raíz y `memory-bank/` contienen configuración de agentes de desarrollo, instrucciones y contexto del proyecto. Guían el trabajo realizado sobre el repositorio; no son funcionalidades en runtime de HealthCore.
+- `/agents`, `/skills`, `/uis` y `/services` contienen entregables de producto (agentes, capacidades reutilizables, interfaces de usuario y código backend/API) y deben seguir los README de sus propias carpetas.
 
-Do not create product assets under `.agents/` or put development-agent rules in product folders.
+No crees activos de producto dentro de `.agents/` ni reglas de desarrollo dentro de carpetas de producto.
 
-## HealthCore integration and safeguards
+## Integración y salvaguardas de HealthCore
 
-- HealthCore operates under HIPAA in the United States and UK GDPR in the United Kingdom. Treat jurisdiction, access, retention, disclosure, and audit requirements as design constraints; do not imply that one policy automatically satisfies both regimes.
-- The two EHR platforms and the billing and scheduling processes are disparate and currently lack a shared data layer. Any future integration must preserve source-system traceability and support auditable access; do not assume integrations or unified records already exist.
-- Audit trails and access records are currently incomplete or separate. Changes involving patient data must make authorization and traceability explicit and be reviewed against the applicable jurisdiction.
-- Do not place real patient data, credentials, secrets, or `.env` files in the repository. Follow data-folder guidance on provenance and privacy; use synthetic or anonymized data for examples and evaluation where appropriate.
-- Prefer the smallest architecture that fits the approved milestone and the six-person technology team. Keep a centralized API unless a concrete operational need justifies a separate worker; avoid speculative microservices and infrastructure.
+- HealthCore opera bajo HIPAA en Estados Unidos y UK GDPR en el Reino Unido. Trata jurisdicción, acceso, retención, divulgación y auditoría como restricciones de diseño; no presupongas que una política satisface automáticamente ambos marcos.
+- Las dos plataformas EHR y los procesos de facturación y programación están separados y actualmente carecen de una capa compartida de datos. Cualquier integración futura debe conservar la trazabilidad del sistema de origen y admitir acceso auditable; no supongas que ya existen integraciones o historiales unificados.
+- Las pistas de auditoría y los registros de acceso están incompletos o separados. Los cambios que impliquen datos de pacientes deben hacer explícitos la autorización y la trazabilidad, y revisarse según la jurisdicción aplicable.
+- No almacenes datos reales de pacientes, credenciales, secretos ni archivos `.env` en el repositorio. Sigue la guía de la carpeta de datos sobre procedencia y privacidad; usa datos sintéticos o anonimizados en ejemplos y evaluación cuando corresponda.
+- Prefiere la arquitectura más pequeña que se ajuste al hito aprobado y al equipo tecnológico de seis personas. Mantén una API centralizada salvo que una necesidad operativa concreta justifique un worker independiente; evita microservicios e infraestructura especulativos.
 
-## Source of truth
+## Fuente de verdad
 
-Use `BRIEFING.md` for HealthCore domain facts, `README.md` at the root for monorepo-wide structure, and the relevant folder-level README for local conventions. If instructions conflict, stop and surface the conflict before making a consequential change.
+Usa `BRIEFING.md` para los hechos de dominio de HealthCore, el `README.md` raíz para la estructura general del monorepo y el README aplicable a cada carpeta para las convenciones locales. Si las instrucciones entran en conflicto, detente y señala el conflicto antes de realizar un cambio con consecuencias.

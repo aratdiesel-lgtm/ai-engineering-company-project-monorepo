@@ -1,42 +1,42 @@
-# Repository Agent Instructions
+# Instrucciones para el agente del repositorio
 
-## Required reading at the start of every session
+## Lectura obligatoria al inicio de cada sesión
 
-Before changing any code or documentation, read these files in order:
+Antes de cambiar cualquier código o documentación, lee estos archivos en el siguiente orden:
 
-1. `BRIEFING.md` for authoritative HealthCore facts, departments, processes, and constraints.
-2. `memory-bank/projectbrief.md` for project objectives and milestone scope.
-3. `memory-bank/techContext.md` for repository architecture, path ownership, and technical/regulatory constraints.
-4. `memory-bank/progress.md` for verified status, completed work, and planned next steps.
+1. `BRIEFING.md` para consultar los hechos, departamentos, procesos y restricciones autorizados de HealthCore.
+2. `memory-bank/projectbrief.md` para conocer los objetivos del proyecto y el alcance del hito.
+3. `memory-bank/techContext.md` para conocer la arquitectura del repositorio, la propiedad de las rutas y las restricciones técnicas y regulatorias.
+4. `memory-bank/progress.md` para consultar el estado verificado, el trabajo completado y los próximos pasos previstos.
 
-If any required file is missing or conflicts with another source, do not infer a replacement or proceed with a consequential change. Report the gap or conflict to the developer. Before working in a repository area, read its `README.md` and any narrower applicable guidance.
+Si falta algún archivo obligatorio o entra en conflicto con otra fuente, no infieras un reemplazo ni continúes con un cambio con consecuencias. Informa al desarrollador de la ausencia o del conflicto. Antes de trabajar en un área del repositorio, lee su `README.md` y cualquier otra guía aplicable y específica.
 
-## Before every commit
+## Antes de cada commit
 
-Complete these steps in order before any commit is proposed:
+Completa estos pasos en el siguiente orden antes de proponer cualquier commit:
 
-1. **Verify branch and scope.** Confirm the active branch is `feature/agent-memory-bank`. Compare the changes with `BRIEFING.md`, `memory-bank/projectbrief.md`, `memory-bank/techContext.md`, and `memory-bank/progress.md`; confirm they fit the approved HealthCore milestone. This milestone is limited to governance and project context: do not introduce product code or applications outside its scope.
-2. **Check repository ownership and compliance.** Read the relevant folder `README.md` and follow the monorepo routes: the public website belongs in `./uis/website`, the internal backoffice in `./uis/backoffice`, and backend/API work in the centralized `/services` application. Keep development-agent configuration (`.agents/`, root `AGENTS.md`, and `memory-bank/`) separate from product assets (`/agents` and `/skills`). Treat HIPAA and UK GDPR as applicable constraints; never add or expose PHI/PII, credentials, secrets, or `.env` files. Identify any protected paths the changes would touch and obtain explicit developer confirmation before changing them.
-3. **Validate scope and working tree.** Check acceptance criteria, HealthCore consistency, formatting, and relevant available tests/checks. Review `git status` and the complete `git diff`; confirm there are no orphaned files, unintended changes, or product code outside the approved scope.
-4. **Update and present.** Record verified work and validation results in `memory-bank/progress.md`. Present a clear summary and the relevant diff to the developer for review and approval. The agent must never execute `git commit` or `git push`; any commit is performed manually by the developer after explicit approval.
+1. **Verifica la rama y el alcance.** Confirma que la rama activa sea `feature/agent-memory-bank`. Compara los cambios con `BRIEFING.md`, `memory-bank/projectbrief.md`, `memory-bank/techContext.md` y `memory-bank/progress.md`; confirma que encajan con el hito aprobado de HealthCore. Este hito se limita a gobernanza y contexto del proyecto: no introduzcas código de producto ni aplicaciones fuera de su alcance.
+2. **Comprueba la propiedad del repositorio y el cumplimiento.** Lee el `README.md` de la carpeta correspondiente y sigue las rutas del monorepo: el sitio web público pertenece a `./uis/website`, el backoffice interno a `./uis/backoffice` y el trabajo de backend/API a la aplicación centralizada `/services`. Mantén separada la configuración de los agentes de desarrollo (`.agents/`, el `AGENTS.md` raíz y `memory-bank/`) de los activos de producto (`/agents` y `/skills`). Trata HIPAA y UK GDPR como restricciones aplicables; nunca añadas ni expongas PHI/PII, credenciales, secretos ni archivos `.env`. Identifica cualquier ruta protegida que los cambios podrían afectar y obtén confirmación explícita del desarrollador antes de modificarlas.
+3. **Valida el alcance y el árbol de trabajo.** Comprueba los criterios de aceptación, la coherencia con HealthCore, el formato y las pruebas o comprobaciones disponibles pertinentes. Revisa `git status` y el `git diff` completo; confirma que no existan archivos huérfanos, cambios involuntarios ni código de producto fuera del alcance aprobado.
+4. **Actualiza y presenta.** Registra el trabajo verificado y los resultados de validación en `memory-bank/progress.md`. Presenta al desarrollador un resumen claro y el diff relevante para revisión y aprobación. El agente nunca debe ejecutar `git commit` ni `git push`; cualquier commit se realizará manualmente por el desarrollador después de una aprobación explícita.
 
-The agent must not run `git commit` or `git push`. A commit, if approved, is performed manually by the developer.
+El agente no debe ejecutar `git commit` ni `git push`. Un commit, si se aprueba, se realizará manualmente por el desarrollador.
 
-## Protected paths
+## Rutas protegidas
 
-Without explicit developer confirmation, do not modify, move, overwrite, or delete:
+Sin confirmación explícita del desarrollador, no modifiques, muevas, sobrescribas ni elimines:
 
-- `BRIEFING.md`, `CONTEXT-healthcore-briefing.md`, and `CONTEXT.md`.
-- `.git/` and all Git metadata.
-- `.env` files and all credentials, tokens, private keys, secrets, or sensitive configuration/data. Never expose PHI/PII in repository content, examples, or logs.
-- Existing root and folder-level `README.md` files, and `docker-compose.yml`.
-- Existing product and infrastructure folders: `/services`, `/uis`, `/data`, `/infra`, `/agents`, `/skills`, `/mcps`, `/workflows`, `/packages`, `/shared`, `/docs`, `/scripts`, and `/internal`.
+- `BRIEFING.md`, `CONTEXT-healthcore-briefing.md` y `CONTEXT.md`.
+- `.git/` y todos los metadatos de Git.
+- Archivos `.env` y todas las credenciales, tokens, claves privadas, secretos o datos/configuración sensibles. Nunca expongas PHI/PII en el contenido del repositorio, ejemplos o registros.
+- Archivos `README.md` existentes en la raíz y en las carpetas, y `docker-compose.yml`.
+- Carpetas existentes de producto e infraestructura: `/services`, `/uis`, `/data`, `/infra`, `/agents`, `/skills`, `/mcps`, `/workflows`, `/packages`, `/shared`, `/docs`, `/scripts` e `/internal`.
 
-An explicit instruction to work in one of these paths authorizes only the specifically requested scope; it does not authorize unrelated cleanup. Preserve the separation between development-agent configuration (`.agents/` and `memory-bank/`) and product assets.
+Una instrucción explícita para trabajar en una de estas rutas autoriza únicamente el alcance solicitado específicamente; no autoriza limpieza no relacionada. Conserva la separación entre la configuración de los agentes de desarrollo (`.agents/` y `memory-bank/`) y los activos de producto.
 
-## Scope and placement
+## Alcance y ubicación
 
-- Follow the root README and the relevant folder README; do not invent parallel trees or put product deliverables in the root.
-- Keep development-agent configuration (`.agents/`, `AGENTS.md`, `memory-bank/`) separate from product assets (`/agents`, `/skills`, `/uis`, `/services`).
-- The current milestone covers governance and HealthCore context only. Do not create product applications or product code unless the developer explicitly authorizes a later implementation milestone.
-- Respect HIPAA in the US and UK GDPR in the UK. Treat the two EHR platforms and existing billing/scheduling systems as disconnected until verified otherwise. Preserve auditability and avoid premature microservices.
+- Sigue el README raíz y el README de la carpeta correspondiente; no inventes árboles paralelos ni coloques entregables de producto en la raíz.
+- Mantén separada la configuración de los agentes de desarrollo (`.agents/`, `AGENTS.md`, `memory-bank/`) de los activos de producto (`/agents`, `/skills`, `/uis`, `/services`).
+- El hito actual solo incluye gobernanza y contexto de HealthCore. No crees aplicaciones ni código de producto a menos que el desarrollador autorice explícitamente un hito posterior de implementación.
+- Respeta HIPAA en Estados Unidos y UK GDPR en el Reino Unido. Considera las dos plataformas EHR y los sistemas existentes de facturación y programación como desconectados hasta que se haya verificado lo contrario. Conserva la auditabilidad y evita microservicios prematuros.

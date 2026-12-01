@@ -1,32 +1,32 @@
-# HealthCore Project Brief
+# Resumen del proyecto HealthCore
 
-## Company
+## Empresa
 
-HealthCore is an ambulatory healthcare network founded in Austin, Texas. It operates 12 clinics: nine in the United States (Texas, Florida, and Georgia) and three in the United Kingdom (London and Manchester). The company has approximately 200 employees and annual revenue of about $28 million. It is led by Dr. Sandra Okonkwo, a physician and CEO.
+HealthCore es una red sanitaria ambulatoria fundada en Austin, Texas. Opera 12 clínicas: nueve en Estados Unidos (Texas, Florida y Georgia) y tres en el Reino Unido (Londres y Mánchester). La empresa cuenta con aproximadamente 200 empleados y unos ingresos anuales cercanos a 28 millones de dólares. Está dirigida por la Dra. Sandra Okonkwo, médica y directora ejecutiva.
 
-HealthCore serves primary care, specialist consultations, chronic disease management, and preventive health programs. Its promise of accessible care includes same-day appointments, extended hours, and bilingual staff in US markets. Its clinics have grown faster than the systems supporting them.
+HealthCore presta atención primaria, consultas con especialistas, gestión de enfermedades crónicas y programas de salud preventiva. Su propuesta de atención accesible incluye citas el mismo día, horarios ampliados y personal bilingüe en los mercados estadounidenses. Sus clínicas han crecido más rápido que los sistemas que las soportan.
 
 ## HealthCore Digital
 
-Dr. Okonkwo created HealthCore Digital to build the systems, workflows, and intelligent tools needed for secure, efficient, patient-centered operations. The work must account for two countries, distinct regulatory regimes, and clinical systems that were acquired or built independently.
+La Dra. Okonkwo creó HealthCore Digital para construir los sistemas, flujos de trabajo y herramientas inteligentes necesarios para operar de manera segura, eficiente y centrada en el paciente. El trabajo debe considerar dos países, marcos regulatorios distintos y sistemas clínicos adquiridos o desarrollados de forma independiente.
 
-## Department needs and current constraints
+## Necesidades departamentales y restricciones actuales
 
-- **Clinical Operations — Dr. Marcus Reid:** Leads about 120 clinicians across 12 sites. US and UK clinics use different, disconnected EHR platforms and local processes. Clinicians spend about 35 minutes per day on documentation; patient records do not follow patients reliably between sites. Needs include a unified EHR-facing API, clinical documentation assistance, cross-site visibility, and operational metrics by clinic.
-- **Patient Experience and Access — Priya Nair:** Leads this function from London. There is no shared online booking system; patients book by phone or reception. Network no-shows are about 22%, representing approximately $1.8 million in lost appointment capacity annually. Proactive reminders, risk-based outreach, rescheduling, and access metrics are needed.
-- **Revenue Cycle and Billing — Tom Callahan:** US claim denials are about 14%, above the cited industry range of 5-8%, with manual submissions and inconsistent coding. UK private-pay billing and a small NHS contract are managed separately. The organization lacks a unified view of collections and denials.
-- **Compliance and Data Governance — Claire Whitfield:** HealthCore must meet HIPAA obligations in the US and UK GDPR obligations in the UK. EHR access records are separate and audit trails are incomplete; responding to patient data requests requires manual work across systems. Systems and data flows require jurisdiction-aware review, access controls, and traceability.
-- **People and Workforce — Diane Foster:** Supports about 200 staff across 12 sites and two employment-law environments. Clinical roles take an average of 47 days to fill; onboarding is manual and continuing medical education (CME) hours are tracked in spreadsheets. Credential checks, onboarding, training, and workforce metrics are current needs.
-- **Technology — James Osei:** Leads a six-person team in Austin. The estate includes two EHR platforms, a US billing platform, a UK billing spreadsheet, phone-based US appointment scheduling, and manual UK calendars. There is no shared data layer, centralized telemetry, or centralized logging. Integration and monitoring must fit this constrained team and existing systems.
-- **Executive Leadership — Dr. Sandra Okonkwo:** Receives delayed, inconsistent weekly reports and cannot readily see network-wide metrics such as no-shows, claim denials, revenue, or patient satisfaction. Executive reporting needs consistent definitions and timely, traceable data.
+- **Operaciones clínicas — Dr. Marcus Reid:** dirige a unos 120 profesionales clínicos en 12 sedes. Las clínicas estadounidenses y británicas utilizan plataformas EHR diferentes y desconectadas, además de procesos locales. El personal clínico dedica aproximadamente 35 minutos al día a documentación; los historiales no acompañan de manera fiable a los pacientes entre sedes. Se necesitan una API unificada hacia el EHR, asistencia de documentación clínica, visibilidad entre sedes y métricas operativas por clínica.
+- **Experiencia del paciente y acceso — Priya Nair:** dirige esta función desde Londres. No existe un sistema compartido de reservas en línea; los pacientes reservan por teléfono o en recepción. Las citas perdidas de la red representan alrededor del 22 % y aproximadamente 1,8 millones de dólares en capacidad de cita perdida al año. Se necesitan recordatorios proactivos, contacto basado en riesgo, reprogramación y métricas de acceso.
+- **Ciclo de ingresos y facturación — Tom Callahan:** los rechazos de reclamaciones estadounidenses representan alrededor del 14 %, por encima del intervalo sectorial citado del 5-8 %, con envíos manuales y codificación inconsistente. La facturación privada del Reino Unido y un pequeño contrato con el NHS se gestionan por separado. La organización carece de una visión unificada de cobros y rechazos.
+- **Cumplimiento y gobierno de datos — Claire Whitfield:** HealthCore debe cumplir las obligaciones HIPAA en Estados Unidos y UK GDPR en el Reino Unido. Los registros de acceso a los EHR están separados y las pistas de auditoría están incompletas; atender solicitudes de datos requiere trabajo manual entre sistemas. Los sistemas y flujos de datos necesitan revisión según la jurisdicción, controles de acceso y trazabilidad.
+- **Personas y fuerza laboral — Diane Foster:** apoya a unos 200 empleados en 12 sedes y dos entornos de derecho laboral. Las vacantes clínicas tardan una media de 47 días en cubrirse; el onboarding es manual y las horas de formación médica continua (CME) se registran en hojas de cálculo. Las verificaciones de credenciales, el onboarding, la formación y las métricas laborales son necesidades actuales.
+- **Tecnología — James Osei:** dirige un equipo de seis personas en Austin. El entorno incluye dos plataformas EHR, una plataforma de facturación estadounidense, una hoja de cálculo de facturación británica, programación telefónica estadounidense y calendarios manuales británicos. No existe una capa compartida de datos, telemetría centralizada ni registros centralizados. La integración y la monitorización deben ajustarse al equipo limitado y a los sistemas existentes.
+- **Dirección ejecutiva — Dra. Sandra Okonkwo:** recibe informes semanales retrasados e inconsistentes y no puede consultar fácilmente métricas de toda la red, como no-shows, rechazos de reclamaciones, ingresos o satisfacción del paciente. La información ejecutiva necesita definiciones consistentes y datos oportunos y trazables.
 
-## Current milestone scope
+## Alcance del hito actual
 
-This milestone establishes governance and AI-ready project context: a reliable HealthCore briefing, repository-specific agent instructions, and a memory bank that keeps future work aligned with the company and monorepo. It does **not** create product applications, APIs, agents, workflows, datasets, or infrastructure. Product implementation requires a separately approved milestone and must follow the relevant folder guidance.
+Este hito establece gobernanza y contexto de proyecto preparado para IA: un briefing fiable de HealthCore, instrucciones específicas para agentes del repositorio y una memoria que mantiene alineado el trabajo futuro con la empresa y el monorepo. **No** crea aplicaciones, APIs, agentes, workflows, datasets ni infraestructura de producto. La implementación de producto requiere un hito aprobado por separado y debe seguir las guías de la carpeta correspondiente.
 
-## Working principles
+## Principios de trabajo
 
-- Treat `BRIEFING.md` as the primary source for HealthCore facts; do not replace them with generic company or healthcare placeholders.
-- Preserve patient privacy and regulatory obligations in all design and implementation decisions.
-- Keep claims and metrics tied to the briefing; identify assumptions rather than presenting them as facts.
-- Keep this milestone focused on context and governance, not product code.
+- Usa `BRIEFING.md` como fuente principal de hechos sobre HealthCore; no los sustituyas por datos genéricos de empresas o sanidad.
+- Conserva la privacidad de los pacientes y las obligaciones regulatorias en todas las decisiones de diseño e implementación.
+- Vincula afirmaciones y métricas al briefing; identifica las suposiciones en lugar de presentarlas como hechos.
+- Mantén este hito centrado en contexto y gobernanza, no en código de producto.
