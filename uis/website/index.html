@@ -6,6 +6,8 @@
   <meta name="description" content="HealthCore ofrece atención ambulatoria confiable en Estados Unidos y Reino Unido, con citas el mismo día y horarios ampliados.">
   <title>HealthCore | Atención ambulatoria confiable</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -21,11 +23,11 @@
       "@type": "QuantitativeValue",
       "value": 200
     },
-    "description": "Red ambulatoria con 12 clínicas en Estados Unidos y Reino Unido, que ofrece atención primaria, consultas con especialistas, gestión de enfermedades crónicas y programas de salud preventiva.",
+    "description": "Red ambulatoria con 12 clínicas en Estados Unidos y Reino Unido: 9 clínicas en EE. UU. y 3 clínicas en Reino Unido.",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Austin",
-      "addressRegion": "TX",
+      "addressRegion": "Texas",
       "addressCountry": "US"
     },
     "areaServed": [
@@ -51,188 +53,288 @@
   }
   </script>
 </head>
-<body class="min-h-screen bg-white text-slate-900 antialiased">
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-3 focus:text-sm focus:font-semibold focus:text-teal-900 focus:outline-none focus:ring-2 focus:ring-teal-600">
+<body class="min-h-screen bg-[#F8FAFC] font-['Commissioner',sans-serif] text-[#0D1C2E] antialiased">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-3 focus:text-sm focus:font-semibold focus:text-[#005C55] focus:outline-none focus:ring-2 focus:ring-[#0F766E]">
     Saltar al contenido principal
   </a>
 
-  <header class="border-b border-slate-200 bg-white">
-    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8" aria-label="Navegación principal">
-      <a href="#inicio" class="flex items-center gap-3 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-4" aria-label="HealthCore, inicio">
-        <span class="flex size-10 items-center justify-center rounded-md bg-teal-700 text-lg font-bold text-white" aria-hidden="true">H</span>
-        <span class="text-xl font-bold text-slate-950">HealthCore</span>
+  <header class="sticky top-0 z-40 border-b border-[#D5E3FC] bg-white/95 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8" aria-label="Navegación principal">
+      <a href="./index.html" class="flex items-center gap-3 rounded-md focus:outline-none focus:ring-2 focus:ring-[#0F766E] focus:ring-offset-4" aria-label="HealthCore, inicio">
+        <span class="flex size-10 items-center justify-center rounded-lg bg-[#005C55] text-white" aria-hidden="true">
+          <span class="material-symbols-outlined text-[22px]">local_hospital</span>
+        </span>
+        <span>
+          <span class="block font-['Red_Hat_Display',sans-serif] text-lg font-bold leading-none text-[#0D1C2E]">HealthCore</span>
+          <span class="mt-1 block text-xs font-semibold text-[#515F74]">Red ambulatoria</span>
+        </span>
       </a>
 
       <div class="hidden items-center gap-6 md:flex">
-        <a href="#servicios" class="rounded-md px-2 py-2 text-sm font-semibold text-slate-700 hover:text-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600">Servicios</a>
-        <a href="#red" class="rounded-md px-2 py-2 text-sm font-semibold text-slate-700 hover:text-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600">Nuestra red</a>
-        <a href="#privacidad" class="rounded-md px-2 py-2 text-sm font-semibold text-slate-700 hover:text-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600">Privacidad</a>
-        <a href="application.html" class="rounded-md bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2" aria-label="Ir al formulario de solicitud de HealthCore">
-          Solicitar atención
+        <a href="#servicios" class="rounded-md px-2 py-2 text-sm font-semibold text-[#515F74] hover:text-[#005C55] focus:outline-none focus:ring-2 focus:ring-[#0F766E]">Servicios</a>
+        <a href="#clinicas" class="rounded-md px-2 py-2 text-sm font-semibold text-[#515F74] hover:text-[#005C55] focus:outline-none focus:ring-2 focus:ring-[#0F766E]">Clínicas</a>
+        <a href="#privacidad" class="rounded-md px-2 py-2 text-sm font-semibold text-[#515F74] hover:text-[#005C55] focus:outline-none focus:ring-2 focus:ring-[#0F766E]">Privacidad</a>
+        <a href="./application.html" class="inline-flex items-center gap-2 rounded-lg bg-[#005C55] px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E] focus:ring-offset-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">assignment</span>
+          Solicitar registro
         </a>
       </div>
 
-      <a href="application.html" class="rounded-md bg-teal-700 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2 md:hidden" aria-label="Ir al formulario de solicitud de HealthCore">
-        Solicitar
-      </a>
+      <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú de navegación" class="inline-flex size-10 items-center justify-center rounded-lg border border-[#BDC9C6] bg-white text-[#0D1C2E] hover:bg-[#EFF4FF] focus:outline-none focus:ring-2 focus:ring-[#0F766E] md:hidden">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+      </button>
+    </nav>
+
+    <nav id="mobile-nav" aria-label="Menú móvil" class="hidden border-t border-[#D5E3FC] bg-white px-4 py-3 md:hidden">
+      <div class="mx-auto flex max-w-7xl flex-col gap-1">
+        <a href="#servicios" class="rounded-md px-3 py-2.5 text-sm font-semibold text-[#0D1C2E] hover:bg-[#EFF4FF] focus:outline-none focus:ring-2 focus:ring-[#0F766E]">Servicios médicos</a>
+        <a href="#clinicas" class="rounded-md px-3 py-2.5 text-sm font-semibold text-[#0D1C2E] hover:bg-[#EFF4FF] focus:outline-none focus:ring-2 focus:ring-[#0F766E]">12 clínicas</a>
+        <a href="#privacidad" class="rounded-md px-3 py-2.5 text-sm font-semibold text-[#0D1C2E] hover:bg-[#EFF4FF] focus:outline-none focus:ring-2 focus:ring-[#0F766E]">Privacidad HIPAA y UK GDPR</a>
+        <a href="./application.html" class="rounded-md px-3 py-2.5 text-sm font-bold text-[#005C55] hover:bg-[#EFF4FF] focus:outline-none focus:ring-2 focus:ring-[#0F766E]">Solicitar registro ambulatorio</a>
+      </div>
     </nav>
   </header>
 
   <main id="main-content">
-    <section id="inicio" class="bg-slate-50" aria-labelledby="hero-heading">
-      <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 sm:py-20 md:grid-cols-2 lg:px-8 lg:py-24">
+    <section id="inicio" class="border-b border-[#D5E3FC] bg-[#F8FAFC]" aria-labelledby="hero-heading">
+      <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 md:grid-cols-2 lg:px-8 lg:py-20">
         <div>
-          <p class="mb-4 text-sm font-bold uppercase text-teal-800">Atención ambulatoria confiable</p>
-          <h1 id="hero-heading" class="max-w-3xl text-4xl font-bold leading-tight text-slate-950 sm:text-5xl lg:text-6xl">
-            Atención cercana, accesible y diseñada para ayudarte
+          <p class="mb-4 inline-flex items-center gap-2 rounded-full bg-[#D5E3FD] px-3 py-1.5 text-xs font-bold text-[#1E293B]">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified_user</span>
+            12 clínicas · EE. UU. y Reino Unido
+          </p>
+          <h1 id="hero-heading" class="font-['Red_Hat_Display',sans-serif] max-w-3xl text-4xl font-bold leading-[1.08] text-[#0D1C2E] sm:text-5xl lg:text-6xl">
+            Atención ambulatoria el mismo día
           </h1>
-          <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-700">
-            HealthCore ofrece atención primaria y especializada en una red de 12 clínicas. Accede a citas el mismo día, horarios ampliados y personal bilingüe en nuestros mercados estadounidenses, con operaciones transfronterizas en Estados Unidos y Reino Unido.
+          <p class="mt-6 max-w-2xl text-base leading-7 text-[#3E4947] sm:text-lg sm:leading-8">
+            Consultas con horarios ampliados en una red de 12 clínicas. HealthCore ofrece atención confiable en Estados Unidos y Reino Unido, con personal bilingüe en los mercados estadounidenses y respaldo HIPAA / UK GDPR.
           </p>
           <div class="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a href="application.html" class="inline-flex items-center justify-center rounded-md bg-teal-700 px-5 py-3 text-base font-semibold text-white shadow-sm hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2">
-              Solicitar atención
+            <a href="./application.html" class="inline-flex items-center justify-center gap-2 rounded-lg bg-[#005C55] px-5 py-3 text-sm font-bold text-white hover:bg-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E] focus:ring-offset-2">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">assignment</span>
+              Solicitar registro
             </a>
-            <a href="#servicios" class="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-5 py-3 text-base font-semibold text-slate-900 hover:border-teal-700 hover:text-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2">
-              Conocer servicios
+            <a href="#clinicas" class="inline-flex items-center justify-center rounded-lg border border-[#BDC9C6] bg-white px-5 py-3 text-sm font-bold text-[#005C55] hover:bg-[#EFF4FF] focus:outline-none focus:ring-2 focus:ring-[#0F766E] focus:ring-offset-2">
+              Ver red de clínicas
             </a>
           </div>
-          <p class="mt-5 text-sm font-medium text-slate-600">Protegemos la información sanitaria con criterios alineados con HIPAA y UK GDPR.</p>
         </div>
 
-        <div class="rounded-md border border-slate-200 bg-white p-6 shadow-sm sm:p-8" role="group" aria-label="Resumen de HealthCore">
-          <h2 class="text-2xl font-bold text-slate-950">Una red pensada para la continuidad</h2>
-          <dl class="mt-6 grid grid-cols-2 gap-4">
-            <div class="border-l-4 border-teal-700 pl-4">
-              <dt class="text-sm text-slate-600">Clínicas</dt>
-              <dd class="mt-1 text-3xl font-bold text-slate-950">12</dd>
-            </div>
-            <div class="border-l-4 border-sky-700 pl-4">
-              <dt class="text-sm text-slate-600">Fundada en</dt>
-              <dd class="mt-1 text-3xl font-bold text-slate-950">2011</dd>
-            </div>
-            <div class="border-l-4 border-teal-700 pl-4">
-              <dt class="text-sm text-slate-600">Países</dt>
-              <dd class="mt-1 text-xl font-bold text-slate-950">EE. UU. y Reino Unido</dd>
-            </div>
-            <div class="border-l-4 border-sky-700 pl-4">
-              <dt class="text-sm text-slate-600">Empleados</dt>
-              <dd class="mt-1 text-xl font-bold text-slate-950">~200</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <section id="servicios" class="border-b border-slate-200 bg-white" aria-labelledby="services-heading">
-      <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-        <div class="max-w-3xl">
-          <p class="text-sm font-bold uppercase text-teal-800">Servicios médicos</p>
-          <h2 id="services-heading" class="mt-3 text-3xl font-bold text-slate-950 sm:text-4xl">Cuidado integral en cada etapa</h2>
-          <p class="mt-4 text-lg leading-8 text-slate-700">Nuestras clínicas combinan atención cotidiana y gestión especializada para que los pacientes reciban apoyo continuo.</p>
-        </div>
-
-        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          <article class="rounded-md border border-slate-200 p-6">
-            <h3 class="text-xl font-bold text-slate-950">Atención primaria</h3>
-            <p class="mt-3 leading-7 text-slate-700">Consultas y seguimiento para cuidar la salud de forma accesible y continua.</p>
-          </article>
-          <article class="rounded-md border border-slate-200 p-6">
-            <h3 class="text-xl font-bold text-slate-950">Consultas con especialistas</h3>
-            <p class="mt-3 leading-7 text-slate-700">Acceso a atención especializada dentro de una red ambulatoria coordinada.</p>
-          </article>
-          <article class="rounded-md border border-slate-200 p-6">
-            <h3 class="text-xl font-bold text-slate-950">Enfermedades crónicas</h3>
-            <p class="mt-3 leading-7 text-slate-700">Acompañamiento para gestionar enfermedades crónicas y mantener el seguimiento.</p>
-          </article>
-          <article class="rounded-md border border-slate-200 p-6">
-            <h3 class="text-xl font-bold text-slate-950">Prevención</h3>
-            <p class="mt-3 leading-7 text-slate-700">Programas centrados en la prevención y en hábitos saludables a largo plazo.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="red" class="bg-slate-950 text-white" aria-labelledby="network-heading">
-      <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-        <div class="grid gap-10 lg:grid-cols-2 lg:items-start">
-          <article>
-            <p class="text-sm font-bold uppercase text-teal-300">Red multinacional</p>
-            <h2 id="network-heading" class="mt-3 text-3xl font-bold sm:text-4xl">12 clínicas en dos países</h2>
-            <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-200">
-              HealthCore cuenta con 9 clínicas en Estados Unidos, distribuidas en Texas, Florida y Georgia, y 3 clínicas en el Reino Unido, en Londres y Mánchester.
-            </p>
-          </article>
-
-          <div class="grid gap-4 sm:grid-cols-2">
-            <article class="rounded-md border border-slate-700 bg-slate-900 p-6">
-              <h3 class="text-xl font-bold">Estados Unidos</h3>
-              <p class="mt-3 leading-7 text-slate-300">Texas, Florida y Georgia, con personal bilingüe en los mercados estadounidenses.</p>
-            </article>
-            <article class="rounded-md border border-slate-700 bg-slate-900 p-6">
-              <h3 class="text-xl font-bold">Reino Unido</h3>
-              <p class="mt-3 leading-7 text-slate-300">Londres y Mánchester, integrados en una red ambulatoria con operaciones transfronterizas.</p>
-            </article>
+        <div class="overflow-hidden rounded-xl border border-[#BDC9C6] bg-white shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2wbaL18pk_jxXpqTgFi1D9M1C_iyPiJt0aAa6a3hVTMCIktlbHRFuCqtp&s=10" class="h-56 w-full object-cover sm:h-72 lg:h-80">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-t border-[#D5E3FC] px-5 py-4">
+            <span class="inline-flex items-center gap-2 text-sm font-semibold text-[#0D1C2E]">
+              <span class="material-symbols-outlined text-[18px] text-[#005C55]" aria-hidden="true">schedule</span>
+              Citas el mismo día
+            </span>
+            <span class="text-sm font-semibold text-[#515F74]">Horarios ampliados</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="privacidad" class="bg-white" aria-labelledby="privacy-heading">
-      <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-        <div class="grid gap-8 lg:grid-cols-3">
-          <article class="lg:col-span-1">
-            <p class="text-sm font-bold uppercase text-teal-800">Diferenciadores</p>
-            <h2 id="privacy-heading" class="mt-3 text-3xl font-bold text-slate-950">Acceso sencillo y responsabilidad</h2>
+    <section aria-label="Indicadores de la red HealthCore" class="border-b border-[#D5E3FC] bg-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-5 px-4 py-7 sm:grid-cols-3 sm:px-6 lg:px-8">
+        <article class="flex items-center gap-3">
+          <span class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-[#EFF4FF] text-[#005C55]" aria-hidden="true">
+            <span class="material-symbols-outlined text-[20px]">event_available</span>
+          </span>
+          <div>
+            <h2 class="text-base font-bold text-[#0D1C2E]">Citas el mismo día</h2>
+            <p class="text-sm text-[#515F74]">Acceso ambulatorio flexible</p>
+          </div>
+        </article>
+        <article class="flex items-center gap-3">
+          <span class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-[#EFF4FF] text-[#005C55]" aria-hidden="true">
+            <span class="material-symbols-outlined text-[20px]">translate</span>
+          </span>
+          <div>
+            <h2 class="text-base font-bold text-[#0D1C2E]">Personal bilingüe</h2>
+            <p class="text-sm text-[#515F74]">En mercados de EE. UU.</p>
+          </div>
+        </article>
+        <article class="flex items-center gap-3">
+          <span class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-[#EFF4FF] text-[#005C55]" aria-hidden="true">
+            <span class="material-symbols-outlined text-[20px]">shield_lock</span>
+          </span>
+          <div>
+            <h2 class="text-base font-bold text-[#0D1C2E]">HIPAA y UK GDPR</h2>
+            <p class="text-sm text-[#515F74]">Privacidad y cumplimiento</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicios" class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8" aria-labelledby="services-heading">
+      <div class="max-w-2xl">
+        <p class="text-sm font-bold uppercase text-[#005C55]">Servicios médicos</p>
+        <h2 id="services-heading" class="mt-2 font-['Red_Hat_Display',sans-serif] text-3xl font-bold text-[#0D1C2E] sm:text-4xl">Atención ambulatoria integral</h2>
+        <p class="mt-4 text-base leading-7 text-[#515F74]">Cuatro áreas de atención confirmadas en el briefing de HealthCore.</p>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="flex h-full flex-col rounded-lg border border-[#D5E3FC] bg-white p-5">
+          <div class="flex size-10 items-center justify-center rounded-lg bg-[#EFF4FF] text-[#005C55]" aria-hidden="true">
+            <span class="material-symbols-outlined text-[20px]">stethoscope</span>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-[#0D1C2E]">Atención primaria</h3>
+          <p class="mt-2 text-sm leading-6 text-[#515F74]">Consultas y seguimiento para atender necesidades de salud habituales.</p>
+        </article>
+
+        <article class="flex h-full flex-col rounded-lg border border-[#D5E3FC] bg-white p-5">
+          <div class="flex size-10 items-center justify-center rounded-lg bg-[#EFF4FF] text-[#005C55]" aria-hidden="true">
+            <span class="material-symbols-outlined text-[20px]">medical_services</span>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-[#0D1C2E]">Consultas con especialistas</h3>
+          <p class="mt-2 text-sm leading-6 text-[#515F74]">Atención especializada dentro de la red ambulatoria de HealthCore.</p>
+        </article>
+
+        <article class="flex h-full flex-col rounded-lg border border-[#D5E3FC] bg-white p-5">
+          <div class="flex size-10 items-center justify-center rounded-lg bg-[#EFF4FF] text-[#005C55]" aria-hidden="true">
+            <span class="material-symbols-outlined text-[20px]">monitoring</span>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-[#0D1C2E]">Gestión de enfermedades crónicas</h3>
+          <p class="mt-2 text-sm leading-6 text-[#515F74]">Acompañamiento para el manejo continuo de enfermedades crónicas.</p>
+        </article>
+
+        <article class="flex h-full flex-col rounded-lg border border-[#D5E3FC] bg-white p-5">
+          <div class="flex size-10 items-center justify-center rounded-lg bg-[#EFF4FF] text-[#005C55]" aria-hidden="true">
+            <span class="material-symbols-outlined text-[20px]">health_and_safety</span>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-[#0D1C2E]">Programas de salud preventiva</h3>
+          <p class="mt-2 text-sm leading-6 text-[#515F74]">Prevención y promoción de hábitos saludables para la comunidad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="clinicas" class="border-y border-[#D5E3FC] bg-[#EFF4FF]" aria-labelledby="network-heading">
+      <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div class="max-w-2xl">
+            <p class="text-sm font-bold uppercase text-[#005C55]">Red multinacional</p>
+            <h2 id="network-heading" class="mt-2 font-['Red_Hat_Display',sans-serif] text-3xl font-bold text-[#0D1C2E] sm:text-4xl">12 clínicas ambulatorias</h2>
+            <p class="mt-4 text-base leading-7 text-[#515F74]">HealthCore opera 9 clínicas en Estados Unidos y 3 en Reino Unido.</p>
+          </div>
+
+          <div role="tablist" aria-label="Filtrar información de clínicas por región" class="inline-flex self-start rounded-lg border border-[#BDC9C6] bg-white p-1">
+            <button type="button" role="tab" aria-selected="true" data-region-filter="all" class="region-tab rounded-md bg-[#005C55] px-3 py-2 text-xs font-bold text-white">Todas (12)</button>
+            <button type="button" role="tab" aria-selected="false" data-region-filter="us" class="region-tab rounded-md px-3 py-2 text-xs font-bold text-[#515F74]">EE. UU. (9)</button>
+            <button type="button" role="tab" aria-selected="false" data-region-filter="uk" class="region-tab rounded-md px-3 py-2 text-xs font-bold text-[#515F74]">Reino Unido (3)</button>
+          </div>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
+          <article data-region="us" class="region-card rounded-lg border border-[#D5E3FC] bg-white p-5 sm:p-6">
+            <div class="flex items-start justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-lg bg-[#EFF4FF] text-[#005C55]" aria-hidden="true">
+                  <span class="material-symbols-outlined text-[20px]">location_on</span>
+                </span>
+                <h3 class="text-lg font-bold text-[#0D1C2E]">Estados Unidos</h3>
+              </div>
+              <span class="rounded-full bg-[#D5E3FD] px-3 py-1 text-xs font-bold text-[#1E293B]">9 clínicas</span>
+            </div>
+            <p class="mt-5 text-sm leading-6 text-[#515F74]">Presencia confirmada en Texas, Florida y Georgia. Las clínicas estadounidenses cuentan con personal bilingüe.</p>
+            <footer class="mt-5 flex items-center justify-between border-t border-[#D5E3FC] pt-4">
+              <span class="text-xs font-bold uppercase text-[#515F74]">HIPAA</span>
+              <a href="./application.html" class="inline-flex items-center gap-2 text-sm font-bold text-[#005C55] hover:underline focus:outline-none focus:ring-2 focus:ring-[#0F766E]">
+                Registrar atención
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
           </article>
 
-          <article class="rounded-md border border-slate-200 p-6">
-            <h3 class="text-xl font-bold text-slate-950">Citas flexibles</h3>
-            <p class="mt-3 leading-7 text-slate-700">Citas el mismo día y horarios ampliados ayudan a reducir esperas innecesarias y a facilitar el acceso.</p>
-          </article>
-
-          <article class="rounded-md border border-slate-200 p-6">
-            <h3 class="text-xl font-bold text-slate-950">Privacidad y cumplimiento</h3>
-            <p class="mt-3 leading-7 text-slate-700">Operamos bajo criterios de HIPAA en Estados Unidos y UK GDPR en el Reino Unido, con especial atención a los datos sanitarios protegidos.</p>
+          <article data-region="uk" class="region-card rounded-lg border border-[#D5E3FC] bg-white p-5 sm:p-6">
+            <div class="flex items-start justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-lg bg-[#EFF4FF] text-[#005C55]" aria-hidden="true">
+                  <span class="material-symbols-outlined text-[20px]">location_on</span>
+                </span>
+                <h3 class="text-lg font-bold text-[#0D1C2E]">Reino Unido</h3>
+              </div>
+              <span class="rounded-full bg-[#D5E3FD] px-3 py-1 text-xs font-bold text-[#1E293B]">3 clínicas</span>
+            </div>
+            <p class="mt-5 text-sm leading-6 text-[#515F74]">Presencia confirmada en Londres y Mánchester, dentro de la red ambulatoria transfronteriza.</p>
+            <footer class="mt-5 flex items-center justify-between border-t border-[#D5E3FC] pt-4">
+              <span class="text-xs font-bold uppercase text-[#515F74]">UK GDPR</span>
+              <a href="./application.html" class="inline-flex items-center gap-2 text-sm font-bold text-[#005C55] hover:underline focus:outline-none focus:ring-2 focus:ring-[#0F766E]">
+                Registrar atención
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="border-t border-slate-200 bg-teal-50" aria-label="Solicitud de atención">
-      <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 py-12 sm:px-6 md:flex-row md:items-center lg:px-8">
-        <div>
-          <h2 class="text-2xl font-bold text-slate-950">¿Quieres solicitar atención en HealthCore?</h2>
-          <p class="mt-2 text-slate-700">Conoce el siguiente paso desde el formulario de aplicación.</p>
+    <section id="privacidad" class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8" aria-labelledby="privacy-heading">
+      <div class="grid items-center gap-6 overflow-hidden rounded-xl border border-[#D5E3FC] bg-white lg:grid-cols-12">
+        <div class="lg:col-span-5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdHndOXYDzYCi1DD2cxCAhk8w6MVazttQYN9CTqzbV9Hd6nIMGsS8i6_y9CM0NZjDF46hQaaZ3WpUwKLq7sS3o_CCwSrkNnXzm0Nzb8ZiycyNgSRz95XNOJrbSiNQ30Hy0irLzyg5ept5pg6XPk99OnqyJY_Jw9qm2j_NUeUfv3XlY0AAuDPBWIVB7_r94a3PZKJyutvI7iMvLTlMKGR3bSgx4-mJT9JW9SH2PoyOGcX6LsEzOJlpuKwSo" alt="Profesional sanitario conversando con una paciente durante una consulta ambulatoria" class="h-56 w-full object-cover lg:h-full">
         </div>
-        <a href="application.html" class="rounded-md bg-teal-700 px-5 py-3 text-base font-semibold text-white shadow-sm hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2">
-          Ir al formulario
-        </a>
+        <article class="p-6 sm:p-8 lg:col-span-7">
+          <p class="inline-flex items-center gap-2 text-sm font-bold text-[#005C55]">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">lock</span>
+            Privacidad desde el primer contacto
+          </p>
+          <h2 id="privacy-heading" class="mt-3 font-['Red_Hat_Display',sans-serif] text-3xl font-bold text-[#0D1C2E] sm:text-4xl">Registro administrativo seguro</h2>
+          <p class="mt-4 max-w-2xl text-base leading-7 text-[#515F74]">La solicitud pública recopila únicamente datos administrativos de contacto y preferencias de atención. No solicita diagnósticos, síntomas, historial médico ni otra PHI clínica.</p>
+          <a href="./application.html" class="mt-6 inline-flex items-center justify-center rounded-lg bg-[#005C55] px-5 py-3 text-sm font-bold text-white hover:bg-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E] focus:ring-offset-2">Ir al formulario de registro</a>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer class="bg-slate-950 text-slate-200">
-    <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-        <div>
-          <h2 class="text-xl font-bold text-white">HealthCore</h2>
-          <p class="mt-3 max-w-sm leading-7 text-slate-300">Red de atención ambulatoria fundada en 2011 en Austin, Texas.</p>
-        </div>
-        <div>
-          <h2 class="text-sm font-bold uppercase text-slate-100">Red</h2>
-          <p class="mt-3 leading-7 text-slate-300">12 clínicas en Estados Unidos y Reino Unido: Texas, Florida, Georgia, Londres y Mánchester.</p>
-        </div>
-        <div>
-          <h2 class="text-sm font-bold uppercase text-slate-100">Cumplimiento</h2>
-          <p class="mt-3 leading-7 text-slate-300">Información sanitaria protegida conforme a criterios HIPAA y UK GDPR.</p>
-        </div>
+  <footer class="border-t border-[#D5E3FC] bg-white">
+    <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-5 px-4 py-8 sm:px-6 md:flex-row md:items-center lg:px-8">
+      <div>
+        <p class="font-['Red_Hat_Display',sans-serif] text-lg font-bold text-[#0D1C2E]">HealthCore</p>
+        <p class="mt-1 text-sm text-[#515F74]">12 clínicas ambulatorias en EE. UU. y Reino Unido.</p>
       </div>
-      <div class="mt-8 flex flex-col gap-4 border-t border-slate-800 pt-6 text-sm sm:flex-row sm:items-center sm:justify-between">
-        <p>HealthCore. Atención ambulatoria en EE. UU. y Reino Unido.</p>
-        <a href="application.html" class="rounded-md text-teal-300 underline decoration-teal-600 underline-offset-4 hover:text-white focus:outline-none focus:ring-2 focus:ring-teal-400">Formulario de aplicación</a>
+      <div class="flex flex-wrap gap-2">
+        <span class="rounded-md bg-[#EFF4FF] px-3 py-1.5 text-xs font-bold text-[#005C55]">HIPAA</span>
+        <span class="rounded-md bg-[#EFF4FF] px-3 py-1.5 text-xs font-bold text-[#005C55]">UK GDPR</span>
+        <a href="./application.html" class="rounded-md px-3 py-1.5 text-xs font-bold text-[#005C55] underline underline-offset-4 hover:text-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]">Formulario de registro</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById("mobile-menu-toggle");
+      const drawer = document.getElementById("mobile-nav");
+
+      if (toggle && drawer) {
+        toggle.addEventListener("click", function () {
+          const isHidden = drawer.classList.contains("hidden");
+          drawer.classList.toggle("hidden");
+          toggle.setAttribute("aria-expanded", String(isHidden));
+          toggle.setAttribute("aria-label", isHidden ? "Cerrar menú de navegación" : "Abrir menú de navegación");
+        });
+      }
+
+      const tabs = document.querySelectorAll(".region-tab");
+      const cards = document.querySelectorAll(".region-card");
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          const filter = tab.getAttribute("data-region-filter");
+
+          tabs.forEach(function (item) {
+            const active = item === tab;
+            item.setAttribute("aria-selected", String(active));
+            item.classList.toggle("bg-[#005C55]", active);
+            item.classList.toggle("text-white", active);
+            item.classList.toggle("text-[#515F74]", !active);
+          });
+
+          cards.forEach(function (card) {
+            const region = card.getAttribute("data-region");
+            card.classList.toggle("hidden", filter !== "all" && region !== filter);
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
