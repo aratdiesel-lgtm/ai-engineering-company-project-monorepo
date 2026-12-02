@@ -15,6 +15,18 @@
   archivos están bajo `.agents/` y el registro de progreso bajo `memory-bank/`;
   no se modificaron carpetas de producto.
 
+## Hito — Sitio Web Público de HealthCore — 2026-12-02
+
+- Rama activa verificada: `feature/public-website`.
+- Se inició el hito de implementación del sitio público dentro de `uis/website/`.
+- Se creó `uis/website/index.html` con la landing page responsive, semántica y basada en los datos confirmados de `BRIEFING.md`; incluye Tailwind CSS mediante CDN, navegación accesible, secciones institucionales y JSON-LD de Schema.org.
+- Se creó `uis/website/README.md` con el propósito del sitio y las instrucciones para ejecutarlo localmente en Codespaces mediante `npx --yes http-server ./uis/website -p 3000 -a 0.0.0.0` y exponer el puerto `3000` como `Public`.
+- Se creó `uis/website/application.html` con el formulario semántico de registro de paciente y solicitud de cita, organizado en los grupos de contacto, preferencia de atención y consentimiento, sin solicitar diagnósticos, síntomas, historial médico ni PHI clínica.
+- Se creó `uis/website/validation.js` para validación en tiempo real, validación al enviar, estados accesibles de error y válido, enfoque del primer campo inválido, resumen simulado de éxito y limpieza completa mediante `reset`.
+- Validaciones completadas: `node --check uis/website/validation.js`, validación HTML con asociaciones `label for`, 11 asociaciones comprobadas y `git diff --check` sin errores.
+- Estado de archivos verificado: `uis/website/README.md`, `uis/website/index.html`, `uis/website/application.html` y `uis/website/validation.js` están presentes como cambios sin confirmar.
+- No se modificó `BRIEFING.md`; no se modificaron rutas fuera de `uis/website/`; no se ejecutaron `git commit` ni `git push`.
+
 ## Pasos planificados del hito
 
 1. Definir reglas enfocadas para agentes de desarrollo bajo `.agents/rules/` para el flujo aprobado del repositorio y las restricciones de HealthCore.

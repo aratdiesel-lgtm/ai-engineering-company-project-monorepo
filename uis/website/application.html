@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Solicitud administrativa de registro y cita ambulatoria de HealthCore.">
+  <title>Solicitud de registro | HealthCore</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="validation.js" defer></script>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-3 focus:text-sm focus:font-semibold focus:text-teal-900 focus:outline-none focus:ring-2 focus:ring-teal-600">
+    Saltar al contenido principal
+  </a>
+
+  <header class="border-b border-slate-200 bg-white">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8" aria-label="Navegación principal">
+      <a href="index.html" class="flex items-center gap-3 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-4" aria-label="HealthCore, volver a la página principal">
+        <span class="flex size-10 items-center justify-center rounded-md bg-teal-700 text-lg font-bold text-white" aria-hidden="true">H</span>
+        <span class="text-xl font-bold text-slate-950">HealthCore</span>
+      </a>
+      <a href="index.html" class="rounded-md border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-800 hover:border-teal-700 hover:text-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2">
+        Volver al inicio
+      </a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+    <div class="mb-8">
+      <p class="text-sm font-bold uppercase text-teal-800">Solicitud ambulatoria</p>
+      <h1 class="mt-3 text-3xl font-bold text-slate-950 sm:text-4xl">Registro de paciente y cita</h1>
+      <p class="mt-4 max-w-3xl leading-7 text-slate-700">
+        Completa esta solicitud con datos administrativos de contacto y preferencias de atención. No incluyas diagnósticos, síntomas, historial médico ni otra información clínica sensible.
+      </p>
+    </div>
+
+    <form id="application-form" novalidate class="space-y-6" aria-describedby="privacy-note">
+      <fieldset class="rounded-md border border-slate-200 bg-white p-5 sm:p-6">
+        <legend class="px-2 text-lg font-bold text-slate-950">Datos de contacto del solicitante</legend>
+
+        <div class="grid gap-5 md:grid-cols-2">
+          <div>
+            <label for="full-name" class="mb-2 block text-sm font-semibold text-slate-800">Nombre completo <span aria-hidden="true">*</span></label>
+            <input id="full-name" name="full-name" type="text" required minlength="3" autocomplete="name" aria-describedby="full-name-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-950 placeholder:text-slate-400 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+            <p id="full-name-error" class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+          </div>
+
+          <div>
+            <label for="email" class="mb-2 block text-sm font-semibold text-slate-800">Correo electrónico <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-950 placeholder:text-slate-400 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+            <p id="email-error" class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+          </div>
+
+          <div>
+            <label for="phone" class="mb-2 block text-sm font-semibold text-slate-800">Teléfono de contacto <span aria-hidden="true">*</span></label>
+            <input id="phone" name="phone" type="tel" required autocomplete="tel" aria-describedby="phone-help phone-error" placeholder="Ej. +1 512 555 0123 o +44 20 7946 0958" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-950 placeholder:text-slate-400 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+            <p id="phone-help" class="mt-2 text-xs text-slate-600">Formato EE. UU. o Reino Unido. Puedes usar prefijo internacional, espacios, paréntesis o guiones.</p>
+            <p id="phone-error" class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+          </div>
+
+          <div>
+            <label for="birth-date" class="mb-2 block text-sm font-semibold text-slate-800">Fecha de nacimiento <span aria-hidden="true">*</span></label>
+            <input id="birth-date" name="birth-date" type="date" required min="1900-01-01" aria-describedby="birth-date-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-950 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+            <p id="birth-date-error" class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="rounded-md border border-slate-200 bg-white p-5 sm:p-6">
+        <legend class="px-2 text-lg font-bold text-slate-950">Preferencia de atención en HealthCore</legend>
+
+        <div class="grid gap-5 md:grid-cols-2">
+          <div>
+            <label for="clinic-region" class="mb-2 block text-sm font-semibold text-slate-800">Región / sede clínica <span aria-hidden="true">*</span></label>
+            <select id="clinic-region" name="clinic-region" required aria-describedby="clinic-region-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-950 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+              <option value="">Selecciona una región</option>
+              <option value="Austin / Texas (EE. UU.)">Austin / Texas (EE. UU.)</option>
+              <option value="Florida (EE. UU.)">Florida (EE. UU.)</option>
+              <option value="Georgia (EE. UU.)">Georgia (EE. UU.)</option>
+              <option value="Londres (Reino Unido)">Londres (Reino Unido)</option>
+              <option value="Mánchester (Reino Unido)">Mánchester (Reino Unido)</option>
+            </select>
+            <p id="clinic-region-error" class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+          </div>
+
+          <div>
+            <label for="service-type" class="mb-2 block text-sm font-semibold text-slate-800">Servicio ambulatorio requerido <span aria-hidden="true">*</span></label>
+            <select id="service-type" name="service-type" required aria-describedby="service-type-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-950 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+              <option value="">Selecciona un servicio</option>
+              <option value="Atención primaria">Atención primaria</option>
+              <option value="Consulta con especialista">Consulta con especialista</option>
+              <option value="Gestión de enfermedades crónicas">Gestión de enfermedades crónicas</option>
+              <option value="Programa de salud preventiva">Programa de salud preventiva</option>
+            </select>
+            <p id="service-type-error" class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+          </div>
+
+          <fieldset class="md:col-span-2">
+            <legend class="mb-3 text-sm font-semibold text-slate-800">Preferencia de horario <span aria-hidden="true">*</span></legend>
+            <div class="grid gap-3 sm:grid-cols-2">
+              <div class="flex cursor-pointer items-center gap-3 rounded-md border border-slate-300 bg-white px-4 py-3 focus-within:ring-2 focus-within:ring-teal-600">
+                <input id="mode-same-day" name="appointment-mode" type="radio" value="Cita el mismo día" required aria-describedby="appointment-mode-error" class="size-4 border-slate-300 text-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+                <label for="mode-same-day" class="text-sm font-medium text-slate-800">Cita el mismo día</label>
+              </div>
+              <div class="flex cursor-pointer items-center gap-3 rounded-md border border-slate-300 bg-white px-4 py-3 focus-within:ring-2 focus-within:ring-teal-600">
+                <input id="mode-extended-hours" name="appointment-mode" type="radio" value="Cita programada en horario ampliado" required aria-describedby="appointment-mode-error" class="size-4 border-slate-300 text-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+                <label for="mode-extended-hours" class="text-sm font-medium text-slate-800">Cita programada en horario ampliado</label>
+              </div>
+            </div>
+            <p id="appointment-mode-error" class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+          </fieldset>
+
+          <div>
+            <label for="preferred-language" class="mb-2 block text-sm font-semibold text-slate-800">Idioma preferido de atención <span aria-hidden="true">*</span></label>
+            <select id="preferred-language" name="preferred-language" required aria-describedby="preferred-language-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-950 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+              <option value="">Selecciona un idioma</option>
+              <option value="Inglés">Inglés</option>
+              <option value="Español — disponible en clínicas de EE. UU.">Español — disponible en clínicas de EE. UU.</option>
+            </select>
+            <p id="preferred-language-error" class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+          </div>
+
+          <div>
+            <label for="patient-count" class="mb-2 block text-sm font-semibold text-slate-800">Número de personas a registrar <span aria-hidden="true">*</span></label>
+            <input id="patient-count" name="patient-count" type="number" min="1" max="10" value="1" required aria-describedby="patient-count-error" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-950 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+            <p id="patient-count-error" class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset id="privacy-fieldset" class="rounded-md border border-slate-200 bg-white p-5 sm:p-6">
+        <legend class="px-2 text-lg font-bold text-slate-950">Privacidad y consentimiento</legend>
+        <div class="flex items-start gap-3 rounded-md text-sm leading-6 text-slate-700 focus-within:ring-2 focus-within:ring-teal-600">
+          <input id="privacy-consent" name="privacy-consent" type="checkbox" required aria-describedby="privacy-consent-error" class="mt-1 size-4 shrink-0 rounded border-slate-300 text-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-600">
+          <label for="privacy-consent">Acepto la política de privacidad aplicable bajo HIPAA (EE. UU.) / UK GDPR (Reino Unido) y confirmo que no enviaré información clínica sensible (PHI) a través de este formulario público.</label>
+        </div>
+        <p id="privacy-consent-error" class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+      </fieldset>
+
+      <div id="form-status" class="hidden rounded-md border px-4 py-3 text-sm font-medium" role="status" aria-live="polite"></div>
+
+      <div class="flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
+        <button type="reset" class="rounded-md border border-slate-300 bg-white px-5 py-3 text-base font-semibold text-slate-800 hover:border-teal-700 hover:text-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2">
+          Limpiar formulario
+        </button>
+        <button type="submit" class="rounded-md bg-teal-700 px-5 py-3 text-base font-semibold text-white shadow-sm hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2">
+          Enviar solicitud
+        </button>
+      </div>
+    </form>
+
+    <p id="privacy-note" class="mt-6 text-xs leading-5 text-slate-600">
+      HealthCore opera bajo HIPAA en Estados Unidos y UK GDPR en el Reino Unido. Este formulario simula el registro administrativo y no debe utilizarse para comunicar urgencias médicas ni información clínica protegida.
+    </p>
+  </main>
+
+  <footer class="bg-slate-950 text-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p class="font-bold text-white">HealthCore</p>
+          <p class="mt-1 text-sm text-slate-300">Atención ambulatoria en Estados Unidos y Reino Unido.</p>
+        </div>
+        <p class="max-w-xl text-sm leading-6 text-slate-300">Aviso: el tratamiento de datos sigue criterios alineados con HIPAA y UK GDPR.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
