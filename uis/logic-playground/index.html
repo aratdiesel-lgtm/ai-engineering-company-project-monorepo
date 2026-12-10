@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthCore Logic Playground</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-900">
+    <main class="mx-auto max-w-7xl px-4 py-8">
+      <header class="mb-8">
+        <p class="text-sm font-semibold uppercase tracking-wide text-sky-700">
+          HealthCore Digital
+        </p>
+        <h1 class="mt-2 text-3xl font-bold">Playground de lógica TypeScript</h1>
+        <p class="mt-2 max-w-3xl text-slate-600">
+          Prueba manual de colecciones, búsquedas, reportes y validaciones con
+          datos ficticios administrativos.
+        </p>
+      </header>
+
+      <section class="grid gap-6 lg:grid-cols-2">
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h2 class="text-xl font-semibold">Filtrar clínicas</h2>
+          <div class="mt-4 grid gap-3 sm:grid-cols-2">
+            <label class="text-sm font-medium">
+              Región
+              <select id="regionFilter" class="mt-1 w-full rounded-lg border border-slate-300 p-2">
+                <option value="ALL">Todas</option>
+                <option value="US">US</option>
+                <option value="UK">UK</option>
+              </select>
+            </label>
+            <label class="text-sm font-medium">
+              Sede
+              <select id="locationFilter" class="mt-1 w-full rounded-lg border border-slate-300 p-2">
+                <option value="ALL">Todas</option>
+                <option value="Texas">Texas</option>
+                <option value="Florida">Florida</option>
+                <option value="Georgia">Georgia</option>
+                <option value="Londres">Londres</option>
+                <option value="Mánchester">Mánchester</option>
+              </select>
+            </label>
+          </div>
+          <button id="filterButton" class="mt-4 rounded-lg bg-sky-700 px-4 py-2 font-semibold text-white hover:bg-sky-800">
+            Ejecutar filtro
+          </button>
+          <pre id="filterResult" class="mt-4 min-h-24 whitespace-pre-wrap rounded-lg bg-slate-950 p-4 text-sm text-slate-100"></pre>
+        </article>
+
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h2 class="text-xl font-semibold">Ordenar clínicas</h2>
+          <div class="mt-4 grid gap-3 sm:grid-cols-2">
+            <label class="text-sm font-medium">
+              Campo
+              <select id="sortField" class="mt-1 w-full rounded-lg border border-slate-300 p-2">
+                <option value="name">Nombre</option>
+                <option value="region">Región</option>
+                <option value="location">Sede</option>
+              </select>
+            </label>
+            <label class="text-sm font-medium">
+              Dirección
+              <select id="sortDirection" class="mt-1 w-full rounded-lg border border-slate-300 p-2">
+                <option value="asc">Ascendente</option>
+                <option value="desc">Descendente</option>
+              </select>
+            </label>
+          </div>
+          <button id="sortButton" class="mt-4 rounded-lg bg-indigo-700 px-4 py-2 font-semibold text-white hover:bg-indigo-800">
+            Ordenar
+          </button>
+          <pre id="sortResult" class="mt-4 min-h-24 whitespace-pre-wrap rounded-lg bg-slate-950 p-4 text-sm text-slate-100"></pre>
+        </article>
+
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h2 class="text-xl font-semibold">Buscar clínica</h2>
+          <label class="mt-4 block text-sm font-medium">
+            ID
+            <input id="searchId" class="mt-1 w-full rounded-lg border border-slate-300 p-2" value="clinic-london" />
+          </label>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <button id="linearSearchButton" class="rounded-lg bg-emerald-700 px-4 py-2 font-semibold text-white hover:bg-emerald-800">
+              Búsqueda lineal
+            </button>
+            <button id="binarySearchButton" class="rounded-lg bg-teal-700 px-4 py-2 font-semibold text-white hover:bg-teal-800">
+              Búsqueda binaria
+            </button>
+          </div>
+          <pre id="searchResult" class="mt-4 min-h-24 whitespace-pre-wrap rounded-lg bg-slate-950 p-4 text-sm text-slate-100"></pre>
+        </article>
+
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h2 class="text-xl font-semibold">Reportes y validaciones</h2>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <button id="reportButton" class="rounded-lg bg-amber-600 px-4 py-2 font-semibold text-white hover:bg-amber-700">
+              Generar reporte
+            </button>
+            <button id="validationButton" class="rounded-lg bg-rose-700 px-4 py-2 font-semibold text-white hover:bg-rose-800">
+              Ejecutar validaciones
+            </button>
+          </div>
+          <pre id="reportResult" class="mt-4 min-h-40 whitespace-pre-wrap rounded-lg bg-slate-950 p-4 text-sm text-slate-100"></pre>
+        </article>
+      </section>
+    </main>
+
+    <script type="module" src="./browser-build/uis/logic-playground/app.js"></script>
+  </body>
+</html>
